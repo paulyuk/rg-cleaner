@@ -22,6 +22,8 @@
 ^securePaaSNspRg-global$
 ^rg-rss-proxy$
 ^rg-languageeastus$
+^rg-wintergreen$
+^rg-m365$
 
 # Managed resource groups (created by Azure services)
 _managed$
@@ -33,3 +35,4 @@ _managed$
 # Security/compliance
 ^SecurityInsights
 ^AzureBackupRG
+^AzSecPackAutoConfigRG$
