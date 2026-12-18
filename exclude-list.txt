@@ -36,3 +36,6 @@ _managed$
 ^SecurityInsights
 ^AzureBackupRG
 ^AzSecPackAutoConfigRG$
+^rg-demo-aigateway-shared-o2hs2fuy-foundryagents$
+^rg-demo-aigateway-shared-o2hs2fuy-gateway$
+^rg-demo-aigateway-shared-o2hs2fuy-foundrymodels$
