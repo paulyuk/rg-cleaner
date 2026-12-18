@@ -28,10 +28,10 @@ DEMO_PATTERNS=(
     "demo" "demos" "dmo" "demonstration"
     "offsite" "off-site" "off_site"
     "build" "ignite" "inspire" "ready" "envision"
-    "summit" "conf" "conference" "meetup" "hackathon"
+    "summit" "conference" "meetup" "hackathon"
     "seattle" "redmond" "vegas" "orlando" "chicago" "austin" "boston" "nyc" "sf" "la"
     "london" "paris" "berlin" "tokyo" "sydney" "singapore" "amsterdam"
-    "test" "tmp" "temp" "scratch" "playground" "sandbox" "poc" "prototype"
+    "tmp" "temp" "scratch" "playground" "poc" "prototype"
     "training" "workshop" "lab" "hands-on" "handson"
 )
 
@@ -330,7 +330,7 @@ select_resource_groups() {
         # Handle special case: empty read could be Enter OR failed read
         # Check for escape sequences (arrow keys)
         if [[ "$key" == $'\x1b' ]]; then
-            read -rsn2 -t 0.1 rest
+            read -rsn2 -t 1 rest
             key+="$rest"
         fi
         
